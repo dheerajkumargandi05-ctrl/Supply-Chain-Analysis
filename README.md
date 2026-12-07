@@ -94,4 +94,9 @@ Based on the analysis, potential business recommendations include:
 - Use data-driven strategies to improve overall supply chain performance.
 
 ## Screenshots
-
+Overview:- https://github.com/dheerajkumargandi05-ctrl/Supply-Chain-Analysis/blob/main/Overview%20DB.png
+Customer & Order Analysis:- https://github.com/dheerajkumargandi05-ctrl/Supply-Chain-Analysis/blob/main/Customer%20%26%20Order%20Analysis%20DB.png
+Product & Category Analysis:- https://github.com/dheerajkumargandi05-ctrl/Supply-Chain-Analysis/blob/main/Product%20%26%20Category%20Analysis%20DB.png
+Supplier Analysis:- https://github.com/dheerajkumargandi05-ctrl/Supply-Chain-Analysis/blob/main/Supplier%20Analysis%20DB.png
+Inventory & Warehouse Analysis:- https://github.com/dheerajkumargandi05-ctrl/Supply-Chain-Analysis/blob/main/Inventory%20%26%20Warehouse%20Analysis%20DB.png
+Shipment & Risk Analysis:- https://github.com/dheerajkumargandi05-ctrl/Supply-Chain-Analysis/blob/main/Shipment%20%26%20Risk%20Analysis%20DB.png
